@@ -125,10 +125,10 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (1 day ago)
+- [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (1 day ago)
+- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (2 days ago)
 - [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (1 week ago)
 - [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (3 weeks ago)
-- [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (1 month ago)
 - [workouse/sitemap-checker](https://github.com/workouse/sitemap-checker) - a tool for validate xml sitemap and sitemap index files for broken links (1 month ago)
 
 #### 🌱 My latest projects
@@ -141,9 +141,9 @@ I am open to new projects, partnerships and clients.
 
 #### 📜 Recent writing
 
-- [Hayatımı Nostr&#39;a Taşıdım](https://blog.emre.xyz/hayatimi-nostr-a-tasidim) (1 day ago)
-- [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (4 days ago)
-- [Aynen Amin](https://blog.emre.xyz/aynen-amin) (4 days ago)
+- [Hayatımı Nostr&#39;a Taşıdım](https://blog.emre.xyz/hayatimi-nostr-a-tasidim) (2 days ago)
+- [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (5 days ago)
+- [Aynen Amin](https://blog.emre.xyz/aynen-amin) (5 days ago)
 - [Otopoez&#39;i Bilmeyen Yunus Emre](https://blog.emre.xyz/otopoezi-bilmeyen-yunus-emre) (1 week ago)
 - [Bitig - AI Orkestrası ve iş yöneticisi](https://blog.emre.xyz/bitig-ai-orkestrasi-ve-is-yoneticisi) (1 week ago)
 
