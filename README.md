@@ -125,9 +125,9 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (1 day ago)
+- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (today)
+- [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (1 day ago)
 - [delirehberi/x2nostr](https://github.com/delirehberi/x2nostr) - Universal, client-side sovereign data migration platform from centralized services to the Nostr protocol. (1 week ago)
-- [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (1 week ago)
 - [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (3 weeks ago)
 - [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (1 month ago)
 
@@ -142,10 +142,10 @@ I am open to new projects, partnerships and clients.
 #### 📜 Recent writing
 
 - [Hayatımı Nostr&#39;a Taşıdım](https://blog.emre.xyz/hayatimi-nostr-a-tasidim) (1 week ago)
-- [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (1 week ago)
-- [Aynen Amin](https://blog.emre.xyz/aynen-amin) (1 week ago)
-- [Otopoez&#39;i Bilmeyen Yunus Emre](https://blog.emre.xyz/otopoezi-bilmeyen-yunus-emre) (2 weeks ago)
-- [Bitig - AI Orkestrası ve iş yöneticisi](https://blog.emre.xyz/bitig-ai-orkestrasi-ve-is-yoneticisi) (2 weeks ago)
+- [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (2 weeks ago)
+- [Aynen Amin](https://blog.emre.xyz/aynen-amin) (2 weeks ago)
+- [Otopoez&#39;i Bilmeyen Yunus Emre](https://blog.emre.xyz/otopoezi-bilmeyen-yunus-emre) (3 weeks ago)
+- [Bitig - AI Orkestrası ve iş yöneticisi](https://blog.emre.xyz/bitig-ai-orkestrasi-ve-is-yoneticisi) (3 weeks ago)
 
 #### 📫 Connect
 - **Websites:** [emre.xyz](https://emre.xyz) | [Workouse](https://workouse.com) | [Jotstr](https://jotstr.com)
