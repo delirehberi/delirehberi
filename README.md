@@ -125,9 +125,9 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (1 day ago)
-- [workouse/site-v2](https://github.com/workouse/site-v2) -  (1 day ago)
-- [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (4 days ago)
+- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (2 days ago)
+- [workouse/site-v2](https://github.com/workouse/site-v2) -  (2 days ago)
+- [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (5 days ago)
 - [delirehberi/x2nostr](https://github.com/delirehberi/x2nostr) - Universal, client-side sovereign data migration platform from centralized services to the Nostr protocol. (1 week ago)
 - [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (3 weeks ago)
 
