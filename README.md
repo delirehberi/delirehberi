@@ -125,8 +125,8 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (1 day ago)
-- [workouse/site-v2](https://github.com/workouse/site-v2) -  (4 days ago)
+- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (2 days ago)
+- [workouse/site-v2](https://github.com/workouse/site-v2) -  (5 days ago)
 - [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (1 week ago)
 - [delirehberi/x2nostr](https://github.com/delirehberi/x2nostr) - Universal, client-side sovereign data migration platform from centralized services to the Nostr protocol. (2 weeks ago)
 - [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (4 weeks ago)
@@ -141,11 +141,11 @@ I am open to new projects, partnerships and clients.
 
 #### 📜 Recent writing
 
+- [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (today)
 - [Hayatımı Nostr&#39;a Taşıdım](https://blog.emre.xyz/hayatimi-nostr-a-tasidim) (2 weeks ago)
-- [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (2 weeks ago)
-- [Aynen Amin](https://blog.emre.xyz/aynen-amin) (2 weeks ago)
-- [Otopoez&#39;i Bilmeyen Yunus Emre](https://blog.emre.xyz/otopoezi-bilmeyen-yunus-emre) (3 weeks ago)
-- [Bitig - AI Orkestrası ve iş yöneticisi](https://blog.emre.xyz/bitig-ai-orkestrasi-ve-is-yoneticisi) (3 weeks ago)
+- [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (3 weeks ago)
+- [Aynen Amin](https://blog.emre.xyz/aynen-amin) (3 weeks ago)
+- [Otopoez&#39;i Bilmeyen Yunus Emre](https://blog.emre.xyz/otopoezi-bilmeyen-yunus-emre) (4 weeks ago)
 
 #### 📫 Connect
 - **Websites:** [emre.xyz](https://emre.xyz) | [Workouse](https://workouse.com) | [Jotstr](https://jotstr.com)
