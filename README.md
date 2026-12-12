@@ -125,8 +125,8 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (3 days ago)
-- [workouse/site-v2](https://github.com/workouse/site-v2) -  (6 days ago)
+- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (4 days ago)
+- [workouse/site-v2](https://github.com/workouse/site-v2) -  (1 week ago)
 - [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (1 week ago)
 - [delirehberi/x2nostr](https://github.com/delirehberi/x2nostr) - Universal, client-side sovereign data migration platform from centralized services to the Nostr protocol. (2 weeks ago)
 - [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (1 month ago)
@@ -141,8 +141,8 @@ I am open to new projects, partnerships and clients.
 
 #### 📜 Recent writing
 
-- [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (today)
-- [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (1 day ago)
+- [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (1 day ago)
+- [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (2 days ago)
 - [Hayatımı Nostr&#39;a Taşıdım](https://blog.emre.xyz/hayatimi-nostr-a-tasidim) (2 weeks ago)
 - [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (3 weeks ago)
 - [Aynen Amin](https://blog.emre.xyz/aynen-amin) (3 weeks ago)
