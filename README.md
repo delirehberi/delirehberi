@@ -125,25 +125,25 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/bitig](https://github.com/delirehberi/bitig) -  (4 days ago)
+- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (today)
+- [delirehberi/bitig](https://github.com/delirehberi/bitig) - Open source MCP-first task tracker and orchestrator for Al coding agents https://bitig.emre.xyz (today)
 - [workouse/site-v2](https://github.com/workouse/site-v2) -  (1 week ago)
 - [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (1 week ago)
 - [delirehberi/x2nostr](https://github.com/delirehberi/x2nostr) - Universal, client-side sovereign data migration platform from centralized services to the Nostr protocol. (2 weeks ago)
-- [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (1 month ago)
 
 #### 🌱 My latest projects
 
 - [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed.
-- [delirehberi/bitig](https://github.com/delirehberi/bitig) - 
+- [delirehberi/bitig](https://github.com/delirehberi/bitig) - Open source MCP-first task tracker and orchestrator for Al coding agents https://bitig.emre.xyz
 - [delirehberi/ai-polish-text](https://github.com/delirehberi/ai-polish-text) - LLM Text Polisher is a cross-browser (Chrome &amp; Firefox) Manifest V3 browser extension that allows you to select text anywhere on the web, right-click (or press Alt&#43;P), and polish it using customizable LLM endpoints (OpenAI, Anthropic Claude, Ollama, Groq, Together AI, vLLM, LM Studio, etc.).
 - [delirehberi/photo.emre.xyz](https://github.com/delirehberi/photo.emre.xyz) - A sovereign, decentralized event photo album platform built on the Nostr protocol, Blossom serverless media servers, and Bitcoin Lightning Network.
 - [delirehberi/cal.emre.xyz](https://github.com/delirehberi/cal.emre.xyz) - An open-source, decentralized calendar and appointment booking platform built on the Nostr protocol (NIP-52). Deployable globally to Cloudflare Workers with zero database dependencies.
 
 #### 📜 Recent writing
 
-- [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (1 day ago)
-- [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (2 days ago)
-- [Hayatımı Nostr&#39;a Taşıdım](https://blog.emre.xyz/hayatimi-nostr-a-tasidim) (2 weeks ago)
+- [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (2 days ago)
+- [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (3 days ago)
+- [Hayatımı Nostr&#39;a Taşıdım](https://blog.emre.xyz/hayatimi-nostr-a-tasidim) (3 weeks ago)
 - [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (3 weeks ago)
 - [Aynen Amin](https://blog.emre.xyz/aynen-amin) (3 weeks ago)
 
