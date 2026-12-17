@@ -125,8 +125,8 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (2 days ago)
-- [delirehberi/bitig](https://github.com/delirehberi/bitig) - Open source MCP-first task tracker and orchestrator for Al coding agents https://bitig.emre.xyz (3 days ago)
+- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (3 days ago)
+- [delirehberi/bitig](https://github.com/delirehberi/bitig) - Open source MCP-first task tracker and orchestrator for Al coding agents https://bitig.emre.xyz (4 days ago)
 - [workouse/site-v2](https://github.com/workouse/site-v2) -  (1 week ago)
 - [delirehberi/emre.xyz](https://github.com/delirehberi/emre.xyz) - Personal landing page (2 weeks ago)
 - [delirehberi/x2nostr](https://github.com/delirehberi/x2nostr) - Universal, client-side sovereign data migration platform from centralized services to the Nostr protocol. (3 weeks ago)
@@ -141,11 +141,11 @@ I am open to new projects, partnerships and clients.
 
 #### 📜 Recent writing
 
-- [Yapay zekâ ile yapılan yazılımlar neden patlamaya mahkûm?](https://blog.emre.xyz/yapay-zeka-ile-yaplan-yazlmlar-neden-patlamaya-mahkum) (2 days ago)
-- [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (5 days ago)
-- [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (6 days ago)
+- [Yapay zekâ ile yapılan yazılımlar neden patlamaya mahkûm?](https://blog.emre.xyz/yapay-zeka-ile-yaplan-yazlmlar-neden-patlamaya-mahkum) (3 days ago)
+- [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (6 days ago)
+- [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (1 week ago)
 - [Hayatımı Nostr&#39;a Taşıdım](https://blog.emre.xyz/hayatimi-nostr-a-tasidim) (3 weeks ago)
-- [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (3 weeks ago)
+- [Himalayalardan Gelen Üçkâğıt](https://blog.emre.xyz/himalayalardan-gelen-uckagt) (4 weeks ago)
 
 #### 📫 Connect
 - **Websites:** [emre.xyz](https://emre.xyz) | [Workouse](https://workouse.com) | [Jotstr](https://jotstr.com)
