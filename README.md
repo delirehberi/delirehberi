@@ -125,8 +125,8 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/newsletter.emre.xyz](https://github.com/delirehberi/newsletter.emre.xyz) - Turn Nostr notes into curated newsletters. (2 days ago)
-- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (3 days ago)
+- [delirehberi/newsletter.emre.xyz](https://github.com/delirehberi/newsletter.emre.xyz) - Turn Nostr notes into curated newsletters. (3 days ago)
+- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (4 days ago)
 - [Nostr-org-tr/rehber.dev](https://github.com/Nostr-org-tr/rehber.dev) - Free NIP-05 identity (adınız@rehber.dev), Lightning address redirection (routing zaps/tips to Alby, Wallet of Satoshi, or custom Lightning wallets), zero server configuration needed. (1 week ago)
 - [delirehberi/photo.emre.xyz](https://github.com/delirehberi/photo.emre.xyz) - A sovereign, decentralized event photo album platform built on the Nostr protocol, Blossom serverless media servers, and Bitcoin Lightning Network. (1 week ago)
 - [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (1 week ago)
@@ -141,8 +141,8 @@ I am open to new projects, partnerships and clients.
 
 #### 📜 Recent writing
 
-- [SKILLS nedir ne değildir](https://blog.emre.xyz/skills-nedir-ne-degildir) (1 day ago)
-- [Vardır bir hayır](https://blog.emre.xyz/vardr-bir-hayr) (2 days ago)
+- [SKILLS nedir ne değildir](https://blog.emre.xyz/skills-nedir-ne-degildir) (2 days ago)
+- [Vardır bir hayır](https://blog.emre.xyz/vardr-bir-hayr) (3 days ago)
 - [Yapay zekâ ile yapılan yazılımlar neden patlamaya mahkûm?](https://blog.emre.xyz/yapay-zeka-ile-yaplan-yazlmlar-neden-patlamaya-mahkum) (1 week ago)
 - [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (2 weeks ago)
 - [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (2 weeks ago)
