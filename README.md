@@ -125,27 +125,27 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (1 day ago)
-- [delirehberi/newsletter.emre.xyz](https://github.com/delirehberi/newsletter.emre.xyz) - Turn Nostr notes into curated newsletters. (6 days ago)
-- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (1 week ago)
-- [Nostr-org-tr/rehber.dev](https://github.com/Nostr-org-tr/rehber.dev) - Free NIP-05 identity (adınız@rehber.dev), Lightning address redirection (routing zaps/tips to Alby, Wallet of Satoshi, or custom Lightning wallets), zero server configuration needed. (1 week ago)
-- [delirehberi/photo.emre.xyz](https://github.com/delirehberi/photo.emre.xyz) - A sovereign, decentralized event photo album platform built on the Nostr protocol, Blossom serverless media servers, and Bitcoin Lightning Network. (1 week ago)
+- [delirehberi/skills.emre.xyz](https://github.com/delirehberi/skills.emre.xyz) - Curated skills for llms on skills.emre.xyz (1 day ago)
+- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (1 day ago)
+- [delirehberi/photo.emre.xyz](https://github.com/delirehberi/photo.emre.xyz) - A sovereign, decentralized event photo album platform built on the Nostr protocol, Blossom serverless media servers, and Bitcoin Lightning Network. (1 day ago)
+- [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (2 days ago)
+- [delirehberi/newsletter.emre.xyz](https://github.com/delirehberi/newsletter.emre.xyz) - Turn Nostr notes into curated newsletters. (1 week ago)
 
 #### 🌱 My latest projects
 
+- [delirehberi/skills.emre.xyz](https://github.com/delirehberi/skills.emre.xyz) - Curated skills for llms on skills.emre.xyz
 - [delirehberi/newsletter.emre.xyz](https://github.com/delirehberi/newsletter.emre.xyz) - Turn Nostr notes into curated newsletters.
 - [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed.
 - [delirehberi/ai-polish-text](https://github.com/delirehberi/ai-polish-text) - LLM Text Polisher is a cross-browser (Chrome &amp; Firefox) Manifest V3 browser extension that allows you to select text anywhere on the web, right-click (or press Alt&#43;P), and polish it using customizable LLM endpoints (OpenAI, Anthropic Claude, Ollama, Groq, Together AI, vLLM, LM Studio, etc.).
 - [delirehberi/photo.emre.xyz](https://github.com/delirehberi/photo.emre.xyz) - A sovereign, decentralized event photo album platform built on the Nostr protocol, Blossom serverless media servers, and Bitcoin Lightning Network.
-- [delirehberi/cal.emre.xyz](https://github.com/delirehberi/cal.emre.xyz) - An open-source, decentralized calendar and appointment booking platform built on the Nostr protocol (NIP-52). Deployable globally to Cloudflare Workers with zero database dependencies.
 
 #### 📜 Recent writing
 
-- [SKILLS nedir ne değildir](https://blog.emre.xyz/skills-nedir-ne-degildir) (5 days ago)
-- [Vardır bir hayır](https://blog.emre.xyz/vardr-bir-hayr) (6 days ago)
+- [Bitig&#39;i neden geliştiriyorum?](https://blog.emre.xyz/bitigi-neden-gelistiriyorum) (today)
+- [SKILLS nedir ne değildir](https://blog.emre.xyz/skills-nedir-ne-degildir) (6 days ago)
+- [Vardır bir hayır](https://blog.emre.xyz/vardr-bir-hayr) (1 week ago)
 - [Yapay zekâ ile yapılan yazılımlar neden patlamaya mahkûm?](https://blog.emre.xyz/yapay-zeka-ile-yaplan-yazlmlar-neden-patlamaya-mahkum) (2 weeks ago)
 - [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (2 weeks ago)
-- [Persistent Bot üzerine bir deneme](https://blog.emre.xyz/persistent-bot-uzerine-bir-deneme) (2 weeks ago)
 
 #### 📫 Connect
 - **Websites:** [emre.xyz](https://emre.xyz) | [Workouse](https://workouse.com) | [Jotstr](https://jotstr.com)
