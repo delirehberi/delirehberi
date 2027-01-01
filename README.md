@@ -125,10 +125,10 @@ I am open to new projects, partnerships and clients.
 
 #### 👷 What I'm currently working on
 
-- [delirehberi/skills.emre.xyz](https://github.com/delirehberi/skills.emre.xyz) - Curated skills for llms on skills.emre.xyz (1 day ago)
-- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (1 day ago)
-- [delirehberi/photo.emre.xyz](https://github.com/delirehberi/photo.emre.xyz) - A sovereign, decentralized event photo album platform built on the Nostr protocol, Blossom serverless media servers, and Bitcoin Lightning Network. (1 day ago)
-- [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (2 days ago)
+- [delirehberi/skills.emre.xyz](https://github.com/delirehberi/skills.emre.xyz) - Curated skills for llms on skills.emre.xyz (2 days ago)
+- [delirehberi/agent-dot](https://github.com/delirehberi/agent-dot) - Unified multi-agent dotfiles, operating directives, language-specific engineering standards, skills, and editor/CLI configuration templates for Claude Code, OpenAI Codex, Google Gemini / Antigravity, and Zed. (2 days ago)
+- [delirehberi/photo.emre.xyz](https://github.com/delirehberi/photo.emre.xyz) - A sovereign, decentralized event photo album platform built on the Nostr protocol, Blossom serverless media servers, and Bitcoin Lightning Network. (2 days ago)
+- [delirehberi/news](https://github.com/delirehberi/news) - A fully autonomous, self-hosted AI News Aggregator powered by Cloudflare Workers, Vectorize, D1, and Nostr. (3 days ago)
 - [delirehberi/newsletter.emre.xyz](https://github.com/delirehberi/newsletter.emre.xyz) - Turn Nostr notes into curated newsletters. (1 week ago)
 
 #### 🌱 My latest projects
@@ -141,11 +141,11 @@ I am open to new projects, partnerships and clients.
 
 #### 📜 Recent writing
 
-- [Bitig&#39;i neden geliştiriyorum?](https://blog.emre.xyz/bitigi-neden-gelistiriyorum) (today)
-- [SKILLS nedir ne değildir](https://blog.emre.xyz/skills-nedir-ne-degildir) (6 days ago)
+- [Bitig&#39;i neden geliştiriyorum?](https://blog.emre.xyz/bitigi-neden-gelistiriyorum) (1 day ago)
+- [SKILLS nedir ne değildir](https://blog.emre.xyz/skills-nedir-ne-degildir) (1 week ago)
 - [Vardır bir hayır](https://blog.emre.xyz/vardr-bir-hayr) (1 week ago)
 - [Yapay zekâ ile yapılan yazılımlar neden patlamaya mahkûm?](https://blog.emre.xyz/yapay-zeka-ile-yaplan-yazlmlar-neden-patlamaya-mahkum) (2 weeks ago)
-- [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (2 weeks ago)
+- [Neden yazılımcı olduk?](https://blog.emre.xyz/neden-yazilimci-olduk) (3 weeks ago)
 
 #### 📫 Connect
 - **Websites:** [emre.xyz](https://emre.xyz) | [Workouse](https://workouse.com) | [Jotstr](https://jotstr.com)
